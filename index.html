@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14283f">
+  <meta name="description" content="کارت ویزیت دیجیتال کافی‌نت حسینی؛ راه‌های تماس، آدرس و ذخیره مخاطب.">
+  <title>کافی‌نت حسینی | کارت ویزیت دیجیتال</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #14283f;
+      --navy-2: #203d59;
+      --orange: #f28a22;
+      --paper: #f4f6f8;
+      --ink: #1d2935;
+      --muted: #6a7886;
+      --line: #e5e9ee;
+      --white: #fff;
+      --shadow: 0 18px 55px rgba(20,40,63,.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 26px 14px;
+      background: radial-gradient(circle at 50% 0%, #e8eef4 0, var(--paper) 48%, #eef1f4 100%);
+      color: var(--ink);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.8;
+    }
+    button, a { font: inherit; }
+    .wrap { width: min(100%, 520px); margin: 0 auto; }
+    .card {
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 26px;
+      background: var(--white);
+      box-shadow: var(--shadow);
+    }
+    .hero {
+      position: relative;
+      padding: 34px 24px 28px;
+      text-align: center;
+      color: white;
+      background: linear-gradient(145deg, var(--navy), var(--navy-2));
+    }
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      left: -70px;
+      top: -105px;
+      border-radius: 50%;
+      background: rgba(242,138,34,.18);
+    }
+    .logo {
+      display: grid;
+      place-items: center;
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 12px;
+      border: 1px solid rgba(255,255,255,.22);
+      border-radius: 23px;
+      background: rgba(255,255,255,.1);
+      font-size: 34px;
+    }
+    h1 { margin: 0; font-size: clamp(24px, 6vw, 30px); letter-spacing: -.5px; }
+    .tagline { margin: 5px 0 0; color: #d7e2ec; font-size: 14px; }
+    .content { padding: 22px; }
+    .intro { margin: 0 0 18px; text-align: center; color: var(--muted); font-size: 13px; }
+    .actions { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    .action {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 54px;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 15px;
+      background: #fff;
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      transition: transform .15s ease, border-color .15s ease, background .15s ease;
+    }
+    .action:hover { transform: translateY(-2px); border-color: #f4c18e; background: #fffaf5; }
+    .action .ico { display: inline-grid; place-items: center; width: 25px; height: 25px; border-radius: 8px; background: #fff0df; color: #a95208; font-size: 15px; }
+    .action.primary { grid-column: 1 / -1; color: white; border-color: var(--orange); background: var(--orange); }
+    .action.primary .ico { color: white; background: rgba(255,255,255,.2); }
+    .section-title { margin: 23px 0 10px; font-size: 15px; color: var(--navy); }
+    .qr-panel {
+      display: grid;
+      grid-template-columns: 1fr 146px;
+      align-items: center;
+      gap: 14px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #fbfcfd;
+    }
+    .qr-copy { font-size: 13px; color: var(--muted); }
+    .qr-copy strong { display: block; margin-bottom: 5px; color: var(--ink); font-size: 14px; }
+    #qrCanvas { display: block; width: 136px; height: 136px; max-width: 100%; padding: 7px; border-radius: 12px; background: white; }
+    .small-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 9px;
+      padding: 8px 12px;
+      border: 0;
+      border-radius: 10px;
+      background: #eaf0f5;
+      color: var(--navy);
+      cursor: pointer;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .nfc-panel {
+      padding: 15px;
+      border: 1px solid #f4d7b8;
+      border-radius: 18px;
+      background: #fffaf4;
+    }
+    .nfc-head { display: flex; align-items: center; gap: 9px; color: var(--navy); font-weight: 700; }
+    .nfc-symbol { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 12px; background: #ffecd7; font-size: 19px; }
+    .nfc-panel p { margin: 8px 0 0; color: var(--muted); font-size: 12px; }
+    .nfc-button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 12px 14px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--navy);
+      color: white;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .nfc-button:disabled { opacity: .6; cursor: not-allowed; }
+    .address { margin-top: 17px; padding-top: 14px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+    .address strong { color: var(--ink); }
+    footer { padding: 15px 10px 2px; text-align: center; color: #85919d; font-size: 11px; }
+    .notice {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      background: #eef5fb;
+      color: #244761;
+      font-size: 12px;
+    }
+    .notice.show { display: block; }
+    .hidden { display: none !important; }
+    @media (max-width: 390px) {
+      .content { padding: 17px; }
+      .qr-panel { grid-template-columns: 1fr 118px; }
+      #qrCanvas { width: 110px; height: 110px; }
+      .action { font-size: 12px; }
+    }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.4/build/qrcode.min.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <article class="card">
+      <header class="hero">
+        <div class="logo" aria-hidden="true">🖥️</div>
+        <h1 id="businessName">کافی‌نت حسینی</h1>
+        <p class="tagline" id="businessTagline">خدمات اینترنتی و کامپیوتری</p>
+      </header>
+
+      <section class="content">
+        <p class="intro">راه‌های ارتباط با ما؛ برای ذخیره مشخصات، دکمه زیر را انتخاب کنید.</p>
+
+        <div class="actions" id="actions">
+          <a class="action primary" href="#" id="saveContact"><span class="ico">＋</span> ذخیره شماره و مشخصات</a>
+          <a class="action" data-field="phone" href="#"><span class="ico">☎</span> تماس تلفنی</a>
+          <a class="action" data-field="whatsapp" href="#"><span class="ico">◉</span> واتساپ</a>
+          <a class="action" data-field="telegram" href="#"><span class="ico">➤</span> تلگرام</a>
+          <a class="action" data-field="eitaa" href="#"><span class="ico">ا</span> ایتا</a>
+          <a class="action" data-field="rubika" href="#"><span class="ico">ر</span> روبیکا</a>
+          <a class="action" data-field="bale" href="#"><span class="ico">ب</span> بله</a>
+          <a class="action" data-field="instagram" href="#"><span class="ico">◎</span> اینستاگرام</a>
+          <a class="action" data-field="website" href="#"><span class="ico">⌘</span> وب‌سایت</a>
+          <a class="action" data-field="map" href="#"><span class="ico">⌖</span> مسیریابی فروشگاه</a>
+          <a class="action" data-field="email" href="#"><span class="ico">✉</span> ایمیل</a>
+        </div>
+
+        <div class="notice show" style="margin-top:14px">
+          شماره پیام‌رسان‌های ایتا، روبیکا، بله و تلگرام:
+          <strong id="messengerNumber">09010284422</strong>
+          <button class="small-btn" id="copyMessengerNumber" type="button">کپی شماره پیام‌رسان‌ها</button>
+          <div style="margin-top:6px">برای ایتا، روبیکا و بله، پس از بازشدن برنامه شماره بالا را جست‌وجو کنید؛ پیدا شدن حساب به تنظیمات حریم خصوصی آن برنامه بستگی دارد.</div>
+        </div>
+
+        <h2 class="section-title">اشتراک‌گذاری با QR Code</h2>
+        <div class="qr-panel">
+          <div class="qr-copy">
+            <strong>صفحه ما را اسکن کنید</strong>
+            مشتری دوربین گوشی را روی این کد بگیرد تا صفحه کارت دیجیتال باز شود.
+            <br>
+            <button class="small-btn" id="copyLink" type="button">کپی لینک صفحه</button>
+            <button class="small-btn" id="downloadQr" type="button">دریافت تصویر QR</button>
+          </div>
+          <canvas id="qrCanvas" width="300" height="300" aria-label="QR Code کارت دیجیتال"></canvas>
+        </div>
+
+        <h2 class="section-title">اشتراک‌گذاری با NFC</h2>
+        <div class="nfc-panel">
+          <div class="nfc-head"><span class="nfc-symbol">⌁</span> ثبت لینک روی برچسب NFC</div>
+          <p>این دکمه در گوشی اندرویدیِ سازگار و مرورگر Chrome، لینک همین صفحه را روی یک تگ NFC خالی و قابل‌نوشتن ثبت می‌کند. بعد مشتری با نزدیک‌کردن گوشی خود به تگ، صفحه را باز می‌کند.</p>
+          <button class="nfc-button" id="writeNfc" type="button">نوشتن لینک روی تگ NFC</button>
+          <div class="notice" id="notice" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="address" id="addressLine"></div>
+      </section>
+    </article>
+    <footer>کارت ویزیت دیجیتال کافی‌نت حسینی</footer>
+  </main>
+
+  <script>
+    /*
+      تنظیمات کسب‌وکار:
+      فقط مقادیر زیر را با اطلاعات واقعی کافی‌نت جایگزین کنید.
+      شماره را با کد کشور یا به شکل 09... وارد کنید.
+      برای شبکه‌های اجتماعی، آدرس کامل یا فقط شناسه را بنویسید.
+    */
+    const BUSINESS = {
+      name: "کافی‌نت حسینی",
+      owner: "",
+      tagline: "خدمات اینترنتی و کامپیوتری",
+      phone: "09114126299",
+      messengerPhone: "09010284422",
+      whatsapp: "989010284422",
+      instagram: "",
+      // لینک مبتنی بر شماره ممکن است به تنظیمات حریم خصوصی تلگرام وابسته باشد.
+      telegram: "",
+      eitaa: "",
+      rubika: "",
+      bale: "",
+      website: "",
+      email: "",
+      address: "مازندران، فریدونکنار، خیابان شهدا، نبش شهدا ۲۱، ایران",
+      // اختیاری: بعد از انتشار سایت، آدرس نهایی را اینجا قرار دهید.
+      // اگر خالی بماند، آدرس همین صفحه استفاده می‌شود.
+      publicUrl: ""
+    };
+
+    const $ = (id) => document.getElementById(id);
+    const clean = (value) => String(value || "").trim();
+    const digits = (value) => {
+      const fa = "۰۱۲۳۴۵۶۷۸۹";
+      const ar = "٠١٢٣٤٥٦٧٨٩";
+      const normalized = String(value || "").replace(/[۰-۹٠-٩]/g, (ch) => {
+        const index = fa.indexOf(ch);
+        return String(index >= 0 ? index : ar.indexOf(ch));
+      });
+      return normalized.replace(/[^0-9+]/g, "");
+    };
+    const pageUrl = () => {
+      const configured = clean(BUSINESS.publicUrl);
+      return configured || (location.protocol === "http:" || location.protocol === "https:" ? location.href.split("#")[0] : "");
+    };
+    const normalizeSocial = (value, base) => {
+      const v = clean(value);
+      if (!v) return "";
+      if (/^https?:\/\//i.test(v)) return v;
+      return base + v.replace(/^@/, "").replace(/^\//, "");
+    };
+    const showNotice = (message) => {
+      const box = $("notice");
+      box.textContent = message;
+      box.classList.add("show");
+    };
+
+    function setLink(field, href) {
+      const link = document.querySelector(`[data-field="${field}"]`);
+      if (!link) return;
+      if (!href) {
+        link.classList.add("hidden");
+        return;
+      }
+      link.href = href;
+      if (["whatsapp", "instagram", "telegram", "eitaa", "rubika", "bale", "website", "map"].includes(field)) {
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+      }
+    }
+
+    function escapeVCard(value) {
+      return String(value || "").replace(/\\/g, "\\\\").replace(/\n/g, "\\n").replace(/,/g, "\\,").replace(/;/g, "\\;");
+    }
+
+    function downloadContact() {
+      const lines = ["BEGIN:VCARD", "VERSION:3.0", `FN:${escapeVCard(BUSINESS.owner || BUSINESS.name)}`, `ORG:${escapeVCard(BUSINESS.name)}`];
+      if (clean(BUSINESS.phone)) lines.push(`TEL;TYPE=WORK,VOICE:${digits(BUSINESS.phone)}`);
+      if (clean(BUSINESS.messengerPhone)) lines.push(`TEL;TYPE=CELL:${digits(BUSINESS.messengerPhone)}`);
+      if (clean(BUSINESS.email)) lines.push(`EMAIL:${escapeVCard(BUSINESS.email)}`);
+      if (clean(BUSINESS.website)) lines.push(`URL:${escapeVCard(BUSINESS.website)}`);
+      if (clean(BUSINESS.address)) lines.push(`ADR;TYPE=WORK:;;${escapeVCard(BUSINESS.address)};;;;`);
+      const social = [
+        normalizeSocial(BUSINESS.instagram, "https://instagram.com/"),
+        normalizeSocial(BUSINESS.telegram, "https://t.me/"),
+        clean(BUSINESS.messengerPhone) ? "شماره پیام‌رسان‌ها: " + BUSINESS.messengerPhone : ""
+      ].filter(Boolean).join(" | ");
+      if (social) lines.push(`NOTE:${escapeVCard("شبکه اجتماعی: " + social)}`);
+      lines.push("END:VCARD");
+      const blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/vcard;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "KafiNet-Hosseini.vcf";
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1200);
+    }
+
+    function render() {
+      $("businessName").textContent = BUSINESS.name;
+      $("businessTagline").textContent = BUSINESS.tagline;
+      $("messengerNumber").textContent = BUSINESS.messengerPhone || "ثبت نشده";
+      const tel = digits(BUSINESS.phone);
+      setLink("phone", tel ? `tel:${tel}` : "");
+      if (tel) document.querySelector(`[data-field="phone"]`).innerHTML = `<span class="ico">☎</span> تماس تلفنی: ${escapeHtml(BUSINESS.phone)}`;
+      setLink("whatsapp", BUSINESS.whatsapp ? `https://wa.me/${digits(BUSINESS.whatsapp).replace(/^\+/, "")}` : "");
+      // پشتیبانی از لینک اختصاصی/شناسه در صورت افزودن آن در آینده؛ در غیر این صورت صفحه اصلی سرویس باز می‌شود.
+      setLink("telegram", normalizeSocial(BUSINESS.telegram, "https://t.me/") || (clean(BUSINESS.messengerPhone) ? `https://t.me/+${digits(BUSINESS.messengerPhone).replace(/^0/, "98")}` : "https://t.me/"));
+      setLink("eitaa", normalizeSocial(BUSINESS.eitaa, "https://eitaa.com/") || "https://eitaa.com/");
+      setLink("rubika", normalizeSocial(BUSINESS.rubika, "https://rubika.ir/") || "https://rubika.ir/");
+      setLink("bale", normalizeSocial(BUSINESS.bale, "https://ble.ir/") || "https://ble.ir/");
+      setLink("instagram", normalizeSocial(BUSINESS.instagram, "https://instagram.com/"));
+      setLink("website", normalizeSocial(BUSINESS.website, "https://"));
+      setLink("email", clean(BUSINESS.email) ? `mailto:${clean(BUSINESS.email)}` : "");
+      const mapUrl = clean(BUSINESS.address) ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(BUSINESS.address)}` : "";
+      setLink("map", mapUrl);
+      if (clean(BUSINESS.address)) {
+        $("addressLine").innerHTML = `<strong>آدرس:</strong> ${escapeHtml(BUSINESS.address)}`;
+      } else {
+        $("addressLine").classList.add("hidden");
+      }
+      $("saveContact").addEventListener("click", (event) => { event.preventDefault(); downloadContact(); });
+      drawQr();
+    }
+
+    function escapeHtml(value) {
+      return String(value).replace(/[&<>"']/g, (char) => ({"&":"&amp;", "<":"&lt;", ">":"&gt;", "\"":"&quot;", "'":"&#39;"}[char]));
+    }
+
+    async function drawQr() {
+      const url = pageUrl();
+      const canvas = $("qrCanvas");
+      const ctx = canvas.getContext("2d");
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      if (!url) {
+        ctx.fillStyle = "#667788";
+        ctx.font = "18px Tahoma";
+        ctx.textAlign = "center";
+        ctx.fillText("پس از انتشار سایت", 150, 140);
+        ctx.fillText("QR ساخته می‌شود", 150, 170);
+        return;
+      }
+      if (window.QRCode && QRCode.toCanvas) {
+        try {
+          await QRCode.toCanvas(canvas, url, { width: 300, margin: 1, errorCorrectionLevel: "H", color: { dark: "#14283f", light: "#ffffff" } });
+        } catch (error) {
+          ctx.fillStyle = "#14283f";
+          ctx.font = "16px Tahoma";
+          ctx.textAlign = "center";
+          ctx.fillText("ساخت QR ناموفق بود", 150, 150);
+        }
+      } else {
+        ctx.fillStyle = "#14283f";
+        ctx.font = "16px Tahoma";
+        ctx.textAlign = "center";
+        ctx.fillText("برای نمایش QR", 150, 140);
+        ctx.fillText("اتصال اینترنت لازم است", 150, 170);
+      }
+    }
+
+    $("copyMessengerNumber").addEventListener("click", async () => {
+      const number = clean(BUSINESS.messengerPhone);
+      if (!number) return showNotice("شماره پیام‌رسان‌ها ثبت نشده است.");
+      try {
+        await navigator.clipboard.writeText(number);
+        showNotice("شماره پیام‌رسان‌ها کپی شد؛ آن را در ایتا، روبیکا یا بله جست‌وجو کنید.");
+      } catch {
+        showNotice("شماره پیام‌رسان‌ها: " + number);
+      }
+    });
+
+    $("copyLink").addEventListener("click", async () => {
+      const url = pageUrl();
+      if (!url) return showNotice("ابتدا سایت را روی یک نشانی اینترنتی منتشر کنید تا لینک قابل اشتراک ساخته شود.");
+      try {
+        await navigator.clipboard.writeText(url);
+        showNotice("لینک صفحه کپی شد.");
+      } catch {
+        showNotice("کپی خودکار در این مرورگر در دسترس نیست. لینک صفحه را از نوار آدرس مرورگر کپی کنید.");
+      }
+    });
+
+    $("downloadQr").addEventListener("click", () => {
+      const url = pageUrl();
+      if (!url) return showNotice("ابتدا سایت را روی یک نشانی اینترنتی منتشر کنید تا QR واقعی ساخته شود.");
+      const a = document.createElement("a");
+      a.download = "KafiNet-Hosseini-QR.png";
+      a.href = $("qrCanvas").toDataURL("image/png");
+      a.click();
+    });
+
+    $("writeNfc").addEventListener("click", async () => {
+      const url = pageUrl();
+      if (!url) return showNotice("ابتدا سایت را با نشانی HTTPS منتشر کنید؛ سپس لینک روی تگ NFC نوشته می‌شود.");
+      if (!window.isSecureContext) return showNotice("برای NFC باید صفحه از طریق HTTPS باز شود.");
+      if (!("NDEFReader" in window)) return showNotice("مرورگر یا گوشی فعلی امکان نوشتن NFC از داخل وب را ندارد. این دکمه را در Chrome روی گوشی اندرویدیِ سازگار امتحان کنید؛ روی آیفون از برنامه سازگار با نوشتن NDEF استفاده کنید.");
+      try {
+        const ndef = new NDEFReader();
+        await ndef.write({ records: [{ recordType: "url", data: url }] });
+        showNotice("لینک با موفقیت روی تگ NFC نوشته شد. حالا با گوشی دیگر تگ را امتحان کنید.");
+      } catch (error) {
+        if (error && error.name === "NotAllowedError") {
+          showNotice("دسترسی NFC داده نشد. مجوز مرورگر را بررسی کنید و دوباره تلاش کنید.");
+        } else {
+          showNotice("نوشتن NFC انجام نشد. مطمئن شوید NFC روشن است و تگ خالی و قابل‌نوشتن را به گوشی نزدیک کرده‌اید.");
+        }
+      }
+    });
+
+    render();
+  </script>
+</body>
+</html>
